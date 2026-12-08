@@ -1,0 +1,50 @@
+/* Шапка: фоновая картинка на всю ширину */
+.site-header {
+  background-image: url(../images/background.jpg);
+  background-size: cover;
+}
+
+.logo {
+  height: 48px;
+}
+
+/* Отступ над подзаголовками разделов */
+.card-subtitle {
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.bookmarks a {
+  margin-right: 1rem;
+}
+
+/* Фото людей: квадрат, обрезается по центру */
+.person-photo {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+/* Форма не растягивается шире 500px на больших экранах */
+.form-narrow {
+  max-width: 500px;
+}
+
+.form-narrow label {
+  display: block;
+}
+
+/* Телефоны: экран уже 576px */
+@media (max-width: 575.98px) {
+  .logo {
+    height: 36px;
+  }
+
+  .site-header h5 {
+    font-size: 1rem;
+  }
+
+  /* Пункты меню в столбик, чтобы не сжимались */
+  .nav-tabs {
+    flex-direction: column;
+  }
+}
