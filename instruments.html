@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Первый портфель — инструменты</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/my.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <header class="card card-header site-header">
+            <div class="card-body d-flex flex-wrap align-items-center gap-3">
+                <a href="./index.html"><img class="logo" src="./images/logo.png" alt="Первый портфель — на главную"></a>
+                <h5 class="card-title mb-0">Инструменты для начинающего инвестора</h5>
+            </div>
+        </header>
+
+        <div class="card">
+            <nav class="card-body">
+                <ul class="nav nav-tabs">
+                    <li class="nav-item"><a class="nav-link" href="./index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="./instruments.html">Инструменты</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./program.html">Я и моя программа</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./form.html">Подбор портфеля</a></li>
+                </ul>
+            </nav>
+
+            <!-- начало уникального содержания страницы -->
+            <main class="card-body">
+                <h5 class="card-title text-center" id="top_of_page">Инструменты</h5>
+
+                <p class="bookmarks">
+                    <a class="card-link" href="#section_1">Карточки инструментов</a>
+                    <a class="card-link" href="#section_2">Как читать карточку</a>
+                </p>
+
+                <h6 class="card-subtitle" id="section_1">Карточки инструментов</h6>
+                <!-- Карточки создаёт js/instruments.js из файла data/instruments.json.
+                     row-cols-* задают число карточек в ряду: 1 на телефоне, 2 на планшете, 4 на компьютере -->
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3" id="node_for_insert"></div>
+                <a class="card-link" href="#top_of_page">к началу страницы</a>
+
+                <h6 class="card-subtitle" id="section_2">Как читать карточку</h6>
+                <ul class="card-text">
+                    <li><span class="fw-bold">Риск</span> — насколько сильно может измениться цена или есть ли шанс не получить деньги обратно.</li>
+                    <li><span class="fw-bold">Срок</span> — на какое время инструмент разумно держать.</li>
+                    <li><span class="fw-bold">Подробнее</span> — сайт, где смотреть параметры: АСВ, Минфин или Московская биржа.</li>
+                </ul>
+                <a class="card-link" href="#top_of_page">к началу страницы</a>
+            </main>
+            <!-- окончание уникального содержания страницы -->
+
+            <footer class="card-footer text-center">
+                Основы web-технологий, контрольная работа 2
+            </footer>
+        </div>
+    </div>
+
+    <script src="./js/instruments.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+
+</html>
